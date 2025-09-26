@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add User</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Add New User</h1>
+    </header>
+    <div class="container">
+        <form action="/user/add" method="post">
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" placeholder="Enter username">
+            <label for="id">ID</label>
+            <input type="text" id="id" name="id" placeholder="Enter ID">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" placeholder="Enter email">
+            <label for="password">Password</label>
+            <input type="text" id="password" name="password" placeholder="Enter password">
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
