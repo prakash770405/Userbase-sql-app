@@ -76,8 +76,6 @@ catch (err)
     let {id}=req.params;
     let q = `SELECT * FROM getuser where id='${id}'`;
     let {password: newpassword, username: newusername} = req.body;
-    console.log(newusername); 
-    console.log(newpassword);
 try {
         connection.query(q, (err, result) => {
         if(err)

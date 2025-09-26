@@ -11,6 +11,8 @@
         <header>
             <h1>Edit User</h1>
         </header>
+        <br>
+        <a href="/user" style="text-decoration:none; margin-left: 10px;"><button>Back</button></a>
         <div class="container">
             <h3>You are about to edit: <%= user.email %></h3>
             <h3>Secret password: <%= user.password %></h3>
@@ -18,7 +20,7 @@
                 <label for="username">Username</label>
                 <textarea id="username" name="username"><%= user.username %></textarea>
                 <label for="password">Password</label>
-                <input type="password" id="password" name="password" placeholder="Enter password">
+                <input type="password" id="password" name="password" required placeholder="Enter password">
                 <button type="submit">Update</button>
             </form>
         </div>
